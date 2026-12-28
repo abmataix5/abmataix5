@@ -1,49 +1,52 @@
-<h1 align="center">¡Hola! Soy Abel Mataix Pascual 👋</h1>
+# Hola, soy Abel Mataix 👋
 
-<p align="center">
-  Desarrollador especializado en <strong>eCommerce</strong> y <strong>automatización de procesos</strong> 🚀
-</p>
+**Desarrollador Backend** | APIs, pagos e integración de sistemas
+
+Más de 4 años desarrollando y manteniendo sistemas en los que un fallo afecta directamente al negocio: plataformas transaccionales, integraciones de pago y APIs en producción.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-abmataix5-0F1730?style=flat-square)](https://www.linkedin.com/in/abmataix5/)
+[![Correo](https://img.shields.io/badge/Correo-mataix.ab%40gmail.com-0F1730?style=flat-square)](mailto:mataix.ab@gmail.com)
+
+## Qué hago
+
+- **APIs e integraciones:** conecto sistemas y mantengo sus datos sincronizados.
+- **Pagos:** integro plataformas de pago y depuro los errores entre ellas.
+- **Producción:** resuelvo incidencias críticas y corrijo su causa.
+- **Automatización:** convierto procesos manuales en flujos automáticos, con IA cuando aporta valor.
+
+## Cómo trabajo
+
+Primero lógica y sentido común, después tecnología. La mejor solución no es la más compleja, sino la que funciona y se mantiene.
+
+## Tecnologías
+
+**Backend**
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Symfony](https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+
+**Datos**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+**Entorno y automatización**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+
+**Frontend**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 
 ---
 
-### 🧑‍💻 Sobre mí
-
-Tengo 25 años y soy programador con más de **5 años de experiencia**, principalmente en proyectos de **eCommerce de alta facturación**. A lo largo de este tiempo he trabajado en entornos muy distintos, lo que me ha permitido adaptarme rápido y aportar soluciones prácticas a problemas reales.
-
-Lo que más me motiva es **detectar procesos manuales y convertirlos en automatizaciones** que ahorran tiempo, reducen errores y hacen que los equipos puedan centrarse en lo que realmente importa.
-
-- 🛒 Experiencia trabajando con **PrestaShop** y **Shopify** en tiendas con alto volumen de ventas.
-- ⚙️ Especializado en **automatización de flujos de trabajo** y procesos repetitivos.
-- 🌱 Siempre aprendiendo nuevas tecnologías y herramientas.
-- 🎵 Fuera del código, la música es mi otra gran pasión.
-
----
-
-### 🛍️ Especialidades
-
-<p>
-  <img src="https://images.seeklogo.com/logo-png/48/1/prestashop-logo-png_seeklogo-482185.png" alt="PrestaShop" height="120" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.shopify.com/shopifycloud/brochure/assets/brand-assets/shopify-logo-primary-logo-456baa801ee66a0a435671082365958316831c9960c480451dd0330bcdae304f.svg" alt="Shopify" height="40" />
-</p>
-
----
-
-### 🧰 Habilidades
-
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/react-%23007ACC.svg?style=for-the-badge&logo=react&logoColor=white)
-![Vue](https://img.shields.io/badge/vue.js-6DA55F?style=for-the-badge&logo=vue.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![PHP](https://img.shields.io/badge/php-777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Bash](https://img.shields.io/badge/bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Liquid](https://img.shields.io/badge/liquid-7AB55C.svg?style=for-the-badge&logo=shopify&logoColor=white)
-![Polaris](https://img.shields.io/badge/polaris-008060.svg?style=for-the-badge&logo=shopify&logoColor=white)
-![Remix](https://img.shields.io/badge/remix-000000.svg?style=for-the-badge&logo=remix&logoColor=white)
-![Smarty](https://img.shields.io/badge/smarty-%23F36854.svg?style=for-the-badge&logo=smarty&logoColor=white)
-
----
-
-### 📊 Estadísticas
-
-![Github Stats](https://github-readme-stats.vercel.app/api/?username=abmataix5&count_private=true&show_icons=true)
+🎵 Fuera del código, la música es mi otra gran pasión.
