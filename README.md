@@ -10,7 +10,7 @@ Más de 4 años desarrollando y manteniendo sistemas en los que un fallo afecta 
 ## Qué hago
 
 - **APIs e integraciones:** conecto sistemas y mantengo sus datos sincronizados.
-- **Pagos:** integro plataformas de pago y depuro los errores entre ellas.
+- **Pagos:** integro plataformas de pago.
 - **Producción:** resuelvo incidencias críticas y corrijo su causa.
 - **Automatización:** convierto procesos manuales en flujos automáticos, con IA cuando aporta valor.
 
